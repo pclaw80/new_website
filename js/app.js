@@ -134,25 +134,60 @@ function renderBarChart(txns) {
 
   if (barChart) barChart.destroy();
 
+  const isDaily = chartMode === 'daily';
   barChart = new Chart(ctx, {
-    type: 'bar',
+    type: 'line',
     data: {
       labels: labels,
       datasets: [{
-        label: chartMode === 'daily' ? 'Daily Spending (HKD)' : 'Weekly Spending (HKD)',
+        label: isDaily ? 'Daily Spending (HKD)' : 'Weekly Spending (HKD)',
         data: values,
-        backgroundColor: 'rgba(79, 70, 229, 0.7)',
+        fill: true,
+        backgroundColor: 'rgba(79, 70, 229, 0.08)',
         borderColor: 'rgba(79, 70, 229, 1)',
-        borderWidth: 1,
-        borderRadius: 4,
+        borderWidth: 2.5,
+        tension: 0.4,
+        pointBackgroundColor: '#4f46e5',
+        pointBorderColor: '#fff',
+        pointBorderWidth: 2,
+        pointRadius: isDaily ? 5 : 6,
+        pointHoverRadius: 8,
+        pointHoverBackgroundColor: '#fff',
+        pointHoverBorderColor: '#4f46e5',
+        pointHoverBorderWidth: 3,
       }]
     },
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      plugins: { legend: { display: false } },
+      interaction: {
+        intersect: false,
+        mode: 'index',
+      },
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1e293b',
+          titleFont: { size: 13 },
+          bodyFont: { size: 14, weight: 'bold' },
+          padding: 12,
+          cornerRadius: 8,
+          displayColors: false,
+          callbacks: {
+            label: ctx => ' 💰 HK$' + ctx.raw.toLocaleString('en-HK', { minimumFractionDigits: 2 })
+          }
+        }
+      },
       scales: {
-        y: { beginAtZero: true, ticks: { callback: v => 'HK$' + v.toLocaleString() } }
+        x: {
+          grid: { display: false },
+          ticks: { font: { size: 11 }, color: '#94a3b8' }
+        },
+        y: {
+          beginAtZero: true,
+          grid: { color: '#f1f5f9' },
+          ticks: { callback: v => 'HK$' + v.toLocaleString(), font: { size: 11 }, color: '#94a3b8' }
+        }
       }
     }
   });
