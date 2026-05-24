@@ -10,20 +10,15 @@ let deleteTargetId = null;
 
 // ========== Data ==========
 function loadData() {
-  try {
-    const raw = localStorage.getItem(DATA_KEY);
-    if (raw) {
-      const d = JSON.parse(raw);
-      d.transactions = d.transactions || [];
-      return d;
-    }
-  } catch (e) { console.error('Data load error', e); }
-  return { transactions: [], categories: CATEGORIES, last_updated: null };
+  return cachedData || loadLocalData();
 }
 
 function saveData(data) {
   data.last_updated = new Date().toISOString();
+  // Save to localStorage as fallback
   localStorage.setItem(DATA_KEY, JSON.stringify(data));
+  // Update in-memory cache
+  cachedData = data;
   document.getElementById('lastUpdated').textContent = 'Updated: ' + new Date().toLocaleString();
 }
 
@@ -437,15 +432,59 @@ function showToast(msg, type) {
   t._timeout = setTimeout(() => t.classList.remove('show'), 2500);
 }
 
+// ========== Server Data ==========
+let cachedData = null;
+let lastServerFetch = null;
+
+async function fetchServerData() {
+  try {
+    const resp = await fetch('./data/transactions.json', { cache: 'no-cache' });
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    const json = await resp.json();
+    if (json.transactions && json.transactions.length > 0) {
+      lastServerFetch = Date.now();
+      console.log(`🌐 Loaded ${json.transactions.length} transactions from server`);
+      return json;
+    }
+  } catch (e) {
+    console.log('🌐 Server data not available, using local:', e.message);
+  }
+  return null;
+}
+
+// Legacy local-only load
+function loadLocalData() {
+  try {
+    const raw = localStorage.getItem(DATA_KEY);
+    if (raw) {
+      const d = JSON.parse(raw);
+      d.transactions = d.transactions || [];
+      return d;
+    }
+  } catch (e) { console.error('Data load error', e); }
+  return { transactions: [], categories: CATEGORIES, last_updated: null };
+}
+
 // ========== Init ==========
-document.addEventListener('DOMContentLoaded', () => {
-  const data = loadData();
+async function initApp() {
+  let data = await fetchServerData();
+
+  if (!data) {
+    data = loadLocalData();
+    console.log('📦 Loaded from localStorage');
+  }
+
   if (data.last_updated) {
     document.getElementById('lastUpdated').textContent = 'Updated: ' + new Date(data.last_updated).toLocaleString();
   }
+  cachedData = data;
   renderAll();
+  initModals();
+}
 
-  // Close modals on overlay click
+document.addEventListener('DOMContentLoaded', initApp);
+
+function initModals() {
   document.querySelectorAll('.modal-overlay').forEach(ov => {
     ov.addEventListener('click', e => {
       if (e.target === ov) {
@@ -454,10 +493,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Keyboard shortcuts
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
       document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
     }
   });
-});
+}

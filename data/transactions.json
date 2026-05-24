@@ -1,0 +1,351 @@
+{
+  "transactions": [
+    {
+      "id": "demo1000",
+      "date": "2026-05-18",
+      "store": "Wellcome Supermarket",
+      "items": [
+        {
+          "name": "Milk 1L",
+          "category": "Groceries",
+          "amount": 25.5
+        },
+        {
+          "name": "Bread",
+          "category": "Groceries",
+          "amount": 15.0
+        },
+        {
+          "name": "Eggs x12",
+          "category": "Groceries",
+          "amount": 32.0
+        },
+        {
+          "name": "Chicken Breast",
+          "category": "Groceries",
+          "amount": 45.3
+        },
+        {
+          "name": "Vegetables",
+          "category": "Groceries",
+          "amount": 39.0
+        }
+      ],
+      "total": 156.8,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1001",
+      "date": "2026-05-18",
+      "store": "MTR",
+      "items": [
+        {
+          "name": "MTR fare",
+          "category": "Transport",
+          "amount": 14.5
+        }
+      ],
+      "total": 14.5,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1002",
+      "date": "2026-05-19",
+      "store": "Starbucks",
+      "items": [
+        {
+          "name": "Latte Grande",
+          "category": "Dining",
+          "amount": 42.0
+        },
+        {
+          "name": "Cookie",
+          "category": "Dining",
+          "amount": 6.0
+        }
+      ],
+      "total": 48.0,
+      "payment": "Credit Card",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1003",
+      "date": "2026-05-19",
+      "store": "大家樂",
+      "items": [
+        {
+          "name": "燒味飯",
+          "category": "Dining",
+          "amount": 42.0
+        },
+        {
+          "name": "凍檸茶",
+          "category": "Dining",
+          "amount": 10.0
+        }
+      ],
+      "total": 52.0,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1004",
+      "date": "2026-05-20",
+      "store": "ParknShop",
+      "items": [
+        {
+          "name": "Rice 5kg",
+          "category": "Groceries",
+          "amount": 68.0
+        },
+        {
+          "name": "Cooking Oil",
+          "category": "Groceries",
+          "amount": 45.9
+        },
+        {
+          "name": "Fruits",
+          "category": "Groceries",
+          "amount": 52.0
+        },
+        {
+          "name": "Toilet Paper",
+          "category": "Groceries",
+          "amount": 38.7
+        },
+        {
+          "name": "Shampoo",
+          "category": "Groceries",
+          "amount": 30.0
+        }
+      ],
+      "total": 234.6,
+      "payment": "Credit Card",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1005",
+      "date": "2026-05-20",
+      "store": "Taxi",
+      "items": [
+        {
+          "name": "Taxi fare",
+          "category": "Transport",
+          "amount": 85.0
+        }
+      ],
+      "total": 85.0,
+      "payment": "Cash",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1006",
+      "date": "2026-05-21",
+      "store": "Mannings",
+      "items": [
+        {
+          "name": "Vitamins",
+          "category": "Health",
+          "amount": 78.0
+        },
+        {
+          "name": "Face mask x50",
+          "category": "Health",
+          "amount": 50.0
+        }
+      ],
+      "total": 128.0,
+      "payment": "Alipay",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1007",
+      "date": "2026-05-21",
+      "store": "譚仔三哥",
+      "items": [
+        {
+          "name": "過橋米線",
+          "category": "Dining",
+          "amount": 58.0
+        },
+        {
+          "name": "凍飲",
+          "category": "Dining",
+          "amount": 10.0
+        }
+      ],
+      "total": 68.0,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1008",
+      "date": "2026-05-22",
+      "store": "Uniqlo",
+      "items": [
+        {
+          "name": "T-shirt x2",
+          "category": "Shopping",
+          "amount": 158.0
+        },
+        {
+          "name": "Shorts",
+          "category": "Shopping",
+          "amount": 141.0
+        }
+      ],
+      "total": 299.0,
+      "payment": "Credit Card",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1009",
+      "date": "2026-05-22",
+      "store": "MTR",
+      "items": [
+        {
+          "name": "MTR fare",
+          "category": "Transport",
+          "amount": 28.0
+        }
+      ],
+      "total": 28.0,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1010",
+      "date": "2026-05-23",
+      "store": "CLP Power",
+      "items": [
+        {
+          "name": "Electricity bill",
+          "category": "Utilities",
+          "amount": 485.0
+        }
+      ],
+      "total": 485.0,
+      "payment": "FPS",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1011",
+      "date": "2026-05-23",
+      "store": "Wellcome Supermarket",
+      "items": [
+        {
+          "name": "Milk 1L",
+          "category": "Groceries",
+          "amount": 25.5
+        },
+        {
+          "name": "Bread",
+          "category": "Groceries",
+          "amount": 15.0
+        },
+        {
+          "name": "Snacks",
+          "category": "Groceries",
+          "amount": 35.0
+        },
+        {
+          "name": "Drinks",
+          "category": "Groceries",
+          "amount": 36.9
+        }
+      ],
+      "total": 112.4,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1012",
+      "date": "2026-05-24",
+      "store": "Starbucks",
+      "items": [
+        {
+          "name": "Americano",
+          "category": "Dining",
+          "amount": 36.0
+        },
+        {
+          "name": "Muffin",
+          "category": "Dining",
+          "amount": 6.0
+        }
+      ],
+      "total": 42.0,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1013",
+      "date": "2026-05-24",
+      "store": "美心MX",
+      "items": [
+        {
+          "name": "叉燒飯",
+          "category": "Dining",
+          "amount": 38.0
+        },
+        {
+          "name": "例湯",
+          "category": "Dining",
+          "amount": 7.0
+        }
+      ],
+      "total": 45.0,
+      "payment": "Octopus",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "demo1014",
+      "date": "2026-05-24",
+      "store": "Deliveroo",
+      "items": [
+        {
+          "name": "Sushi platter",
+          "category": "Dining",
+          "amount": 148.0
+        },
+        {
+          "name": "Delivery fee",
+          "category": "Dining",
+          "amount": 20.0
+        }
+      ],
+      "total": 168.0,
+      "payment": "Credit Card",
+      "receipt_ref": "",
+      "notes": ""
+    }
+  ],
+  "categories": [
+    "Groceries",
+    "Dining",
+    "Transport",
+    "Shopping",
+    "Entertainment",
+    "Utilities",
+    "Health",
+    "Housing",
+    "Other"
+  ],
+  "last_updated": "2026-05-24T03:22:39.010814"
+}

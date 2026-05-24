@@ -18,4 +18,4 @@ receipts/*.pdf
 !receipts/.gitkeep
 
 # Keep sample data separate from real data
-data/transactions.json
+# data/transactions.json  ← now committed for server sync
