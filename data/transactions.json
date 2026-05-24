@@ -13,12 +13,12 @@
         {
           "name": "Bread",
           "category": "Groceries",
-          "amount": 15.0
+          "amount": 15
         },
         {
           "name": "Eggs x12",
           "category": "Groceries",
-          "amount": 32.0
+          "amount": 32
         },
         {
           "name": "Chicken Breast",
@@ -28,7 +28,7 @@
         {
           "name": "Vegetables",
           "category": "Groceries",
-          "amount": 39.0
+          "amount": 39
         }
       ],
       "total": 156.8,
@@ -60,15 +60,15 @@
         {
           "name": "Latte Grande",
           "category": "Dining",
-          "amount": 42.0
+          "amount": 42
         },
         {
           "name": "Cookie",
           "category": "Dining",
-          "amount": 6.0
+          "amount": 6
         }
       ],
-      "total": 48.0,
+      "total": 48,
       "payment": "Credit Card",
       "receipt_ref": "",
       "notes": ""
@@ -81,15 +81,15 @@
         {
           "name": "燒味飯",
           "category": "Dining",
-          "amount": 42.0
+          "amount": 42
         },
         {
           "name": "凍檸茶",
           "category": "Dining",
-          "amount": 10.0
+          "amount": 10
         }
       ],
-      "total": 52.0,
+      "total": 52,
       "payment": "Octopus",
       "receipt_ref": "",
       "notes": ""
@@ -102,7 +102,7 @@
         {
           "name": "Rice 5kg",
           "category": "Groceries",
-          "amount": 68.0
+          "amount": 68
         },
         {
           "name": "Cooking Oil",
@@ -112,7 +112,7 @@
         {
           "name": "Fruits",
           "category": "Groceries",
-          "amount": 52.0
+          "amount": 52
         },
         {
           "name": "Toilet Paper",
@@ -122,7 +122,7 @@
         {
           "name": "Shampoo",
           "category": "Groceries",
-          "amount": 30.0
+          "amount": 30
         }
       ],
       "total": 234.6,
@@ -138,10 +138,10 @@
         {
           "name": "Taxi fare",
           "category": "Transport",
-          "amount": 85.0
+          "amount": 85
         }
       ],
-      "total": 85.0,
+      "total": 85,
       "payment": "Cash",
       "receipt_ref": "",
       "notes": ""
@@ -154,15 +154,15 @@
         {
           "name": "Vitamins",
           "category": "Health",
-          "amount": 78.0
+          "amount": 78
         },
         {
           "name": "Face mask x50",
           "category": "Health",
-          "amount": 50.0
+          "amount": 50
         }
       ],
-      "total": 128.0,
+      "total": 128,
       "payment": "Alipay",
       "receipt_ref": "",
       "notes": ""
@@ -175,15 +175,15 @@
         {
           "name": "過橋米線",
           "category": "Dining",
-          "amount": 58.0
+          "amount": 58
         },
         {
           "name": "凍飲",
           "category": "Dining",
-          "amount": 10.0
+          "amount": 10
         }
       ],
-      "total": 68.0,
+      "total": 68,
       "payment": "Octopus",
       "receipt_ref": "",
       "notes": ""
@@ -196,15 +196,15 @@
         {
           "name": "T-shirt x2",
           "category": "Shopping",
-          "amount": 158.0
+          "amount": 158
         },
         {
           "name": "Shorts",
           "category": "Shopping",
-          "amount": 141.0
+          "amount": 141
         }
       ],
-      "total": 299.0,
+      "total": 299,
       "payment": "Credit Card",
       "receipt_ref": "",
       "notes": ""
@@ -217,10 +217,10 @@
         {
           "name": "MTR fare",
           "category": "Transport",
-          "amount": 28.0
+          "amount": 28
         }
       ],
-      "total": 28.0,
+      "total": 28,
       "payment": "Octopus",
       "receipt_ref": "",
       "notes": ""
@@ -233,10 +233,10 @@
         {
           "name": "Electricity bill",
           "category": "Utilities",
-          "amount": 485.0
+          "amount": 485
         }
       ],
-      "total": 485.0,
+      "total": 485,
       "payment": "FPS",
       "receipt_ref": "",
       "notes": ""
@@ -254,12 +254,12 @@
         {
           "name": "Bread",
           "category": "Groceries",
-          "amount": 15.0
+          "amount": 15
         },
         {
           "name": "Snacks",
           "category": "Groceries",
-          "amount": 35.0
+          "amount": 35
         },
         {
           "name": "Drinks",
@@ -280,15 +280,15 @@
         {
           "name": "Americano",
           "category": "Dining",
-          "amount": 36.0
+          "amount": 36
         },
         {
           "name": "Muffin",
           "category": "Dining",
-          "amount": 6.0
+          "amount": 6
         }
       ],
-      "total": 42.0,
+      "total": 42,
       "payment": "Octopus",
       "receipt_ref": "",
       "notes": ""
@@ -301,15 +301,15 @@
         {
           "name": "叉燒飯",
           "category": "Dining",
-          "amount": 38.0
+          "amount": 38
         },
         {
           "name": "例湯",
           "category": "Dining",
-          "amount": 7.0
+          "amount": 7
         }
       ],
-      "total": 45.0,
+      "total": 45,
       "payment": "Octopus",
       "receipt_ref": "",
       "notes": ""
@@ -322,16 +322,72 @@
         {
           "name": "Sushi platter",
           "category": "Dining",
-          "amount": 148.0
+          "amount": 148
         },
         {
           "name": "Delivery fee",
           "category": "Dining",
-          "amount": 20.0
+          "amount": 20
         }
       ],
-      "total": 168.0,
+      "total": 168,
       "payment": "Credit Card",
+      "receipt_ref": "",
+      "notes": ""
+    },
+    {
+      "id": "tx24052401",
+      "date": "2026-05-24",
+      "store": "Octopus (八達通)",
+      "items": [
+        {
+          "name": "MTR Fare",
+          "category": "Transport",
+          "amount": 15.8
+        },
+        {
+          "name": "MTR Fare",
+          "category": "Transport",
+          "amount": 83.2
+        },
+        {
+          "name": "Top-up",
+          "category": "Transport",
+          "amount": 600
+        },
+        {
+          "name": "MTR Fare",
+          "category": "Transport",
+          "amount": 77.4
+        },
+        {
+          "name": "Purchase",
+          "category": "Shopping",
+          "amount": 64
+        },
+        {
+          "name": "Purchase",
+          "category": "Shopping",
+          "amount": 66.8
+        },
+        {
+          "name": "Purchase",
+          "category": "Shopping",
+          "amount": 95.5
+        },
+        {
+          "name": "Purchase",
+          "category": "Shopping",
+          "amount": 86
+        },
+        {
+          "name": "Purchase",
+          "category": "Shopping",
+          "amount": 26
+        }
+      ],
+      "total": 1114.7,
+      "payment": "Octopus",
       "receipt_ref": "",
       "notes": ""
     }
@@ -347,5 +403,5 @@
     "Housing",
     "Other"
   ],
-  "last_updated": "2026-05-24T03:22:39.010814"
+  "last_updated": "2026-05-24T04:08:26.379Z"
 }
